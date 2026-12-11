@@ -28,5 +28,4 @@ jupyter notebook
 ## Източници на данните
 
 - Качество на въздуха – архив на Sensor.Community: https://archive.sensor.community/2026-11-26/
-- Качество на виното – Wine Quality, UCI Machine Learning Repository: https://archive.ics.uci.edu/dataset/186/wine+quality
 - Рентни плащания, обл. Кърджали – Портал за отворени данни: https://data.egov.bg/data/view/67f0e0f6-1966-4715-9946-e2b0cf1afa83
